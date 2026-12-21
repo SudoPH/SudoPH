@@ -76,11 +76,11 @@ I build Minecraft plugins focused on gameplay, performance, and server customiza
 
 ---
 
-## Open Source
+## License & Source Availability
 
-My projects are publicly available on GitHub. Feel free to explore the code, report issues, suggest improvements, or contribute in accordance with each project's license.
+My projects are **source-available**, not OSI-approved open source or FSF free software. You are welcome to explore the code, report issues, suggest improvements, or contribute in accordance with each project's license.
 
-Projects are source-available under the [**MIT + NO CLAUDE License (MITNC-1.0)**](https://github.com/the-shop/mitnc/blob/main/LICENSE) unless stated otherwise.
+Unless stated otherwise, projects are licensed under the [**MIT + NO CLAUDE License (MITNC-1.0)**](https://github.com/the-shop/mitnc/blob/main/LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC.
 
 ---
 
