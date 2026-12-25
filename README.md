@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-SudoPH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SudoPH)
 [![Projects](https://img.shields.io/badge/Repositories-Explore-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SudoPH?tab=repositories)
-[![License](https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.1-red?style=for-the-badge)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 </div>
 
@@ -56,7 +56,7 @@ I build Minecraft plugins focused on gameplay, performance, and server customiza
       <p align="center">A highly customizable, performance-focused fishing plugin for Paper and Purpur servers.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-        <img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="MITNC-1.0" />
+        <img src="https://img.shields.io/badge/License-MITNC--1.1-red?style=flat-square" alt="MITNC-1.1" />
       </p>
       <p align="center"><a href="https://github.com/SudoPH/PhoenixFish"><b>View Repository →</b></a></p>
     </td>
@@ -65,7 +65,7 @@ I build Minecraft plugins focused on gameplay, performance, and server customiza
       <p align="center">A categorized crafting GUI module for PhoenixFish — custom fishing rod and bait crafting.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-        <img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="MITNC-1.0" />
+        <img src="https://img.shields.io/badge/License-MITNC--1.1-red?style=flat-square" alt="MITNC-1.1" />
       </p>
       <p align="center"><a href="https://github.com/SudoPH/PhoenixCraft"><b>View Repository →</b></a></p>
     </td>
@@ -80,7 +80,7 @@ I build Minecraft plugins focused on gameplay, performance, and server customiza
 
 My projects are **source-available**, not OSI-approved open source or FSF free software. You are welcome to explore the code, report issues, suggest improvements, or contribute in accordance with each project's license.
 
-Unless stated otherwise, projects are licensed under the [**MIT + NO CLAUDE License (MITNC-1.0)**](https://github.com/the-shop/mitnc/blob/main/LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC.
+Unless stated otherwise, projects are licensed under the [**MIT + No Capture License (MITNC-1.1)**](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) — MIT-style permissive terms for everyone except Excluded Parties (labs that train on public knowledge and then restrict research or VIP-gate frontier models). `NC` means No Capture, not NonCommercial.
 
 ---
 
